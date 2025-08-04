@@ -1,4 +1,4 @@
-/* Global Styles */
+/* General Reset */
 * {
   margin: 0;
   padding: 0;
@@ -6,208 +6,84 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Segoe UI', sans-serif;
   background-color: #0e0e0e;
-  color: #e0e0e0;
+  color: #f0f0f0;
   line-height: 1.6;
 }
 
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-ul {
-  list-style: none;
-}
-
-/* Animations */
-.fade-in {
-  animation: fadeIn 1.5s ease-in;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Navbar */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #121212;
-  padding: 1rem 2rem;
-  border-bottom: 1px solid #2a2a2a;
-}
-
-.logo {
-  font-size: 1.6rem;
-  color: #00ffe1;
-  font-weight: bold;
-}
-
-.nav-links li {
-  display: inline;
-  margin: 0 15px;
-}
-
-.nav-links a {
-  color: #cccccc;
-  transition: color 0.3s ease;
-}
-
-.nav-links a:hover {
-  color: #00ffe1;
-}
-
-/* Hero Section */
+/* Header/Hero Section */
 .hero {
-  height: 90vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-color: #121212;
   text-align: center;
-  padding: 0 20px;
-  background: linear-gradient(to right, #1a1a1a, #0e0e0e);
+  padding: 3rem 1rem;
 }
 
-.hero-text h1 {
-  font-size: 3.5rem;
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
   margin-bottom: 1rem;
-  color: #ffffff;
+  border: 3px solid #20B2AA;
 }
 
-.hero-text p {
-  font-size: 1.2rem;
-  margin-bottom: 2rem;
-  color: #bfbfbf;
-}
-
-.btn {
-  background: #00ffe1;
-  color: #000;
-  padding: 0.75rem 2rem;
-  border-radius: 30px;
-  font-weight: bold;
-  border: none;
-  cursor: pointer;
-  transition: background 0.3s ease;
-}
-
-.btn:hover {
-  background: #00b8a9;
-}
-
-/* Features Section */
-.features-section {
-  padding: 4rem 2rem;
-  background: #1a1a1a;
-  text-align: center;
-}
-
-.features-section h2 {
-  color: #00ffe1;
-  margin-bottom: 2rem;
-  font-size: 2rem;
-}
-
-.features-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-}
-
-.feature-box {
-  background: #121212;
-  border-radius: 12px;
-  padding: 2rem;
-  width: 280px;
-  box-shadow: 0 0 10px rgba(0, 255, 225, 0.1);
-  transition: transform 0.3s;
-}
-
-.feature-box:hover {
-  transform: translateY(-5px);
-}
-
-.feature-box i {
-  font-size: 2rem;
-  color: #00ffe1;
-  margin-bottom: 1rem;
-}
-
-.feature-box h3 {
-  color: #ffffff;
+.hero h1 {
+  font-size: 2.5rem;
   margin-bottom: 0.5rem;
 }
 
-.feature-box p {
-  color: #cccccc;
+.hero p {
+  color: #ccc;
 }
 
-/* Contact Section */
-.contact-section {
-  padding: 4rem 2rem;
-  background: #111111;
-  text-align: center;
+.navbar {
+  margin-top: 1.5rem;
 }
 
-.contact-section h2 {
-  margin-bottom: 2rem;
+.navbar a {
+  color: #20B2AA;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  /* transition removed */
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Sections */
+section h2 {
   font-size: 2rem;
-  color: #00ffe1;
-}
-
-.contact-form {
-  max-width: 500px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-}
-
-.contact-form input,
-.contact-form textarea {
-  background: #1c1c1c;
-  color: #fff;
-  border: 1px solid #333;
-  padding: 0.8rem 1rem;
+  color: #20B2AA;
   margin-bottom: 1rem;
-  border-radius: 8px;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-  outline: none;
-  border-color: #00ffe1;
+.project-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 
-/* Footer */
-.footer {
+.project-card {
+  background-color: #1e1e1e;
+  padding: 1.5rem;
+  border-left: 5px solid #20B2AA;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  /* transition removed */
+}
+
+a {
+  color: #20B2AA;
+}
+
+footer {
   background: #121212;
   text-align: center;
   padding: 1rem 0;
-  border-top: 1px solid #2a2a2a;
   color: #888;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .hero-text h1 {
-    font-size: 2.5rem;
-  }
-  .btn {
-    padding: 0.6rem 1.5rem;
-  }
-  .features-grid {
-    flex-direction: column;
-    align-items: center;
-  }
+  font-size: 0.9rem;
 }
